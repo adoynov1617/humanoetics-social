@@ -1211,5 +1211,37 @@
     "postId": "2628211090980111",
     "permalink": null,
     "when": "2026-11-29T12:42:18.861Z"
+  },
+  {
+    "id": "2026-11-5aday-2026-11-29-4-vapros",
+    "at": "2026-11-29T16:43:00+02:00",
+    "platform": "instagram",
+    "mediaId": "18088687613363194",
+    "permalink": "https://www.instagram.com/stories/humanoetics/4041345117210858095",
+    "when": "2026-11-29T20:58:30.221Z"
+  },
+  {
+    "id": "2026-11-5aday-2026-11-29-4-vapros#facebook",
+    "at": "2026-11-29T16:43:00+02:00",
+    "platform": "facebook",
+    "postId": "1172833768614305",
+    "permalink": null,
+    "when": "2026-11-29T20:58:36.405Z"
+  },
+  {
+    "id": "2026-11-5aday-2026-11-29-6-otgovor",
+    "at": "2026-11-29T21:13:00+02:00",
+    "platform": "instagram",
+    "mediaId": "18000114819046062",
+    "permalink": "https://www.instagram.com/stories/humanoetics/4041345251528198758",
+    "when": "2026-11-29T20:58:45.149Z"
+  },
+  {
+    "id": "2026-11-5aday-2026-11-29-6-otgovor#facebook",
+    "at": "2026-11-29T21:13:00+02:00",
+    "platform": "facebook",
+    "postId": "1885895832847744",
+    "permalink": null,
+    "when": "2026-11-29T20:58:50.846Z"
   }
 ]
