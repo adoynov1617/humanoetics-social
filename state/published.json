@@ -1333,5 +1333,21 @@
     "at": "2026-12-03T21:13:00+02:00",
     "skipped": "late",
     "when": "2026-12-04T09:47:51.861Z"
+  },
+  {
+    "id": "2026-11-w2-3-18-lines",
+    "at": "2026-12-05T19:07:00+02:00",
+    "platform": "instagram",
+    "mediaId": "17922909648464478",
+    "permalink": "https://www.instagram.com/p/Dgk45cvGmVX/",
+    "when": "2026-12-05T18:09:16.586Z"
+  },
+  {
+    "id": "2026-11-w2-3-18-lines#facebook",
+    "at": "2026-12-05T19:07:00+02:00",
+    "platform": "facebook",
+    "postId": "1485446367979150_122114019369550118",
+    "permalink": "https://www.facebook.com/122096628771550118/posts/122114019369550118",
+    "when": "2026-12-05T18:09:33.595Z"
   }
 ]
