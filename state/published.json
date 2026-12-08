@@ -1349,5 +1349,21 @@
     "postId": "1485446367979150_122114019369550118",
     "permalink": "https://www.facebook.com/122096628771550118/posts/122114019369550118",
     "when": "2026-12-05T18:09:33.595Z"
+  },
+  {
+    "id": "2026-11-w2-3-19-not-self",
+    "at": "2026-12-07T19:07:00+02:00",
+    "platform": "instagram",
+    "mediaId": "17870232288675634",
+    "permalink": "https://www.instagram.com/p/DgrKueSl42V/",
+    "when": "2026-12-08T04:40:34.239Z"
+  },
+  {
+    "id": "2026-11-w2-3-19-not-self#facebook",
+    "at": "2026-12-07T19:07:00+02:00",
+    "platform": "facebook",
+    "postId": "1485446367979150_122114870211550118",
+    "permalink": "https://www.facebook.com/122096628771550118/posts/122114870211550118",
+    "when": "2026-12-08T04:40:49.040Z"
   }
 ]
